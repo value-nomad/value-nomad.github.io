@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://value-nomad.com/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://value-nomad.com/og-cover.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/%EB%A7%88%EC%9D%84%EC%8A%A4%ED%85%8C%EC%9D%B4.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://value-nomad.com/og-townstay.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/V.NOMAD_%ED%9A%8C%EC%82%AC%EC%86%8C%EA%B0%9C%EC%84%9C_2026.pdf</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>
