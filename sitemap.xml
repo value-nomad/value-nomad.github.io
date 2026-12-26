@@ -1,23 +1,213 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://value-nomad.com/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/"/>
     <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <image:image><image:loc>https://value-nomad.com/og-cover.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://value-nomad.com/%EB%A7%88%EC%9D%84%EC%8A%A4%ED%85%8C%EC%9D%B4.html</loc>
+    <loc>https://value-nomad.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/"/>
     <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://value-nomad.com/og-townstay.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://value-nomad.com/V.NOMAD_%ED%9A%8C%EC%82%AC%EC%86%8C%EA%B0%9C%EC%84%9C_2026.pdf</loc>
+    <loc>https://value-nomad.com/about/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/about/"/>
     <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/about/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/approach/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/approach/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/approach/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/approach/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/en/approach/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/approach/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/approach/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/approach/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/contact/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/contact/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/privacy/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/privacy/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/stories/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/stories/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/stories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/stories/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/en/stories/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/stories/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/stories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/stories/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/stories/five-rooms/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/stories/five-rooms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/stories/five-rooms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/stories/five-rooms/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/en/stories/five-rooms/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/stories/five-rooms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/stories/five-rooms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/stories/five-rooms/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/stories/tax-board/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/stories/tax-board/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/stories/tax-board/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/stories/tax-board/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/en/stories/tax-board/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/stories/tax-board/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/stories/tax-board/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/stories/tax-board/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/stories/town-hotel/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/stories/town-hotel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/stories/town-hotel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/stories/town-hotel/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/en/stories/town-hotel/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/stories/town-hotel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/stories/town-hotel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/stories/town-hotel/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/stories/why-first/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/stories/why-first/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/stories/why-first/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/stories/why-first/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/en/stories/why-first/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/stories/why-first/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/stories/why-first/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/stories/why-first/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/work/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/work/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/work/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/en/work/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/work/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/work/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/work/maseulstay/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/work/maseulstay/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/work/maseulstay/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/work/maseulstay/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/en/work/maseulstay/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/work/maseulstay/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/work/maseulstay/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/work/maseulstay/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/work/mtelli/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/work/mtelli/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/work/mtelli/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/work/mtelli/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/en/work/mtelli/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/work/mtelli/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/work/mtelli/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/work/mtelli/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/work/nts-tax-trip/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/work/nts-tax-trip/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/work/nts-tax-trip/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/work/nts-tax-trip/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/en/work/nts-tax-trip/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/work/nts-tax-trip/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/work/nts-tax-trip/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/work/nts-tax-trip/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/work/petpermint/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/work/petpermint/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/work/petpermint/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/work/petpermint/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://value-nomad.com/en/work/petpermint/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://value-nomad.com/work/petpermint/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://value-nomad.com/en/work/petpermint/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://value-nomad.com/work/petpermint/"/>
+    <lastmod>2026-12-26</lastmod>
   </url>
 </urlset>

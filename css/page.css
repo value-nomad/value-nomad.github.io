@@ -1,0 +1,35 @@
+/* 안쪽 페이지가 함께 쓰는 틀: 머리 · 두 단 · 사실 표 · 목록 · 다음 질문 · 문의 */
+.pt{padding:48px var(--m) 96px}.pt h1{margin-bottom:24px}.pt .t1+.t1{margin-top:12px}
+.jump{display:flex;flex-wrap:wrap;gap:0 34px;margin-top:24px}.jump .ln{font-weight:600}
+.s{display:grid;grid-template-columns:3fr 9fr;gap:0 24px;padding:96px var(--m) 0}
+.s>h2{font-size:var(--t1);line-height:1.46;letter-spacing:-.028em;font-weight:600}
+.s .Q+.t1,.s .t1+.t1,.s .t1+.ln{margin-top:24px}
+.end{padding-bottom:96px}
+.bc{display:flex;gap:10px;align-items:center;color:var(--g);min-height:44px}.bc a{display:flex;flex:none;align-items:center;min-height:44px;color:var(--k);font-weight:600;white-space:nowrap}
+@media(hover:hover){.bc a:hover{text-decoration:underline;text-underline-offset:5px}}.bc a:active{color:var(--g);transition:color var(--press)}
+.fx{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;border-bottom:1px solid var(--l)}
+.fx div{border-top:1px solid var(--l);padding:14px 0 16px;display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px}.fx dt{color:var(--g)}
+.rows{border-bottom:1px solid var(--l)}.rows li{border-top:1px solid var(--l)}
+.rows a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 24px;align-items:baseline;padding:18px 0 20px}.rows b{font-weight:600}.rows span{color:var(--g)}
+.rows b::after{content:"";display:inline-block;width:.42em;height:.364em;margin-left:.32em;vertical-align:.1em;background:var(--k);clip-path:var(--dot);transform:scale(0);transform-origin:50% 0;transition:transform .22s var(--out)}
+@media(hover:hover){.rows a:hover b::after{transform:none}}.rows a:focus-visible b::after{transform:none}.rows a:active b::after{transform:scale(.6);transition-duration:var(--press)}.rows a:visited b::after{background-color:var(--g)}
+
+/* 다음 질문: 홈 첫 화면처럼 물음표 아래 창이 매달린다 */
+.nx{--v:min(40vw,660px);overflow:hidden;padding-top:192px}.nx a{position:relative;display:block;padding:0 var(--m) calc(var(--v)*.866 + 14px)}
+.nx .q{position:relative;font-family:VNOpen,VNHead,VNHeadX,Pretendard}
+/* 물음표가 없는 제목은 마지막 글자 아래에 창을 매단다 */
+.nx .q.fin{font-family:inherit}.nx .q.fin .nv{left:50%}
+.nv{position:absolute;left:.2573em;top:calc(100% - .02em);display:block;width:var(--v);aspect-ratio:1/.866;margin-left:calc(var(--v)/-2);overflow:hidden;clip-path:polygon(0 0,50% 0,100% 0,100% 0,50% 100%,0 0);transition:clip-path .44s var(--out)}
+@media(hover:hover){.nx a:hover .nv{clip-path:polygon(0 0,50% 0,100% 0,100% 88%,50% 100%,0 88%)}}
+.nx a:focus-visible .nv{clip-path:polygon(0 0,50% 0,100% 0,100% 88%,50% 100%,0 88%)}.nx a:focus-visible{outline-offset:-6px}.nx a:active .nv{clip-path:polygon(0 0,50% 0,100% 0,100% 40%,50% 100%,0 40%);transition-duration:var(--press)}
+.nx .ln{position:absolute;left:var(--m);bottom:8px;font-size:var(--t1);letter-spacing:-.028em}
+.cta{padding:192px var(--m) 96px}.cta div{display:flex;flex-wrap:wrap;gap:24px;align-items:center;margin-top:28px}
+
+@media(max-width:767px){
+ .pt{padding:16px var(--m) 64px}.pt h1{margin-bottom:18px}.jump{gap:0 22px;margin-top:14px}
+ .s{display:block;padding-top:64px}.s>h2{margin-bottom:14px}.end{padding-bottom:64px}
+ .fx{display:block}.fx div{grid-template-columns:84px minmax(0,1fr);padding:12px 0}
+ .rows a{display:block;padding:14px 0 16px}.rows b{display:block}
+ .nx{--v:min(78vw,380px);padding-top:104px}.nx a{padding-bottom:calc(var(--v)*.866 + 76px)}.nx .q.fin{position:static}.nx .q.fin .nv{top:auto;bottom:76px}
+ .cta{padding:104px var(--m) 72px}
+}

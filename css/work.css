@@ -1,0 +1,29 @@
+/* 작업 목록: 크기가 다른 창 넷이 양쪽 화면 끝에 붙고, 아래에 함께한 일을 줄로 적는다 */
+/* 거르기: 유형과 분야를 고르면 줄이 남는다. 자바스크립트가 없으면 이 막대를 내보이지 않는다 */
+.flt{margin-top:48px;border-top:1px solid var(--l);padding-top:20px}
+.flt>div{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.flt button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--l);font-weight:600;white-space:nowrap;transition:background-color .2s,color .2s,border-color .2s,opacity var(--press)}
+.flt button span{font-family:Mont,Montserrat,sans-serif;font-weight:400;letter-spacing:0;color:var(--g)}
+.flt button[aria-pressed=true]{background:var(--k);color:var(--w);border-color:var(--k)}
+.flt button[aria-pressed=true] span{color:var(--l)}
+@media(hover:hover){.flt button:hover{border-color:var(--k)}}
+.flt button:focus-visible{outline-offset:3px}.flt button:active{opacity:.6;transition-duration:var(--press)}
+.flt .sm{margin-bottom:14px}
+
+.four{display:flex;flex-direction:column;gap:96px;padding:0 var(--m)}
+.four .row{display:flex;gap:24px;align-items:flex-end}
+.four .row li{flex:var(--ar,1) 1 0;min-width:0;margin:0}
+.four a{display:block}.four a>*{display:block}.four .Q{margin:20px 0 14px;min-height:2.44em}.four b{font-weight:600}.four .lk{margin-top:10px}
+.all{padding:192px var(--m) 0}.all>.t1{max-width:34em;margin-top:24px}
+.g{padding-top:96px;scroll-margin-top:0}.g h3{font-weight:600;margin-bottom:18px}
+.g table{width:100%;border-collapse:collapse;text-align:left}.g tbody tr{border-top:1px solid var(--l)}.g tbody tr:last-child{border-bottom:1px solid var(--l)}
+.g td,.g tbody th{padding:12px 24px 13px 0;font-weight:400;vertical-align:baseline}.g .y{width:16.6%;color:var(--g)}.g .c{width:25%}.g .f{width:8.4%;color:var(--g);padding-right:0;white-space:nowrap}
+.g .has th{font-weight:600}.g .ln{min-height:0;white-space:normal}
+.g .more{min-height:56px}.g .more[aria-expanded=true]::after{transform:rotate(180deg)}
+.js .g.cut tr:nth-child(n+9){display:none}
+@media(max-width:767px){
+ .four{gap:56px}.four .row{display:block}.four .row li+li{margin-top:56px!important}.four .Q{min-height:0;margin:16px 0 8px}.four .lk{margin-top:4px}
+ .all{padding-top:112px}.g{padding-top:56px}
+ .g tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;padding:12px 0 13px}.g td,.g tbody th{padding:0;width:auto!important}
+ .g tbody th{grid-column:1/3;grid-row:1}.g .c{grid-row:2;color:var(--g)}.g .y{grid-row:2;grid-column:2}.g .f{display:none}
+}
