@@ -32,4 +32,5 @@
  .rows a{display:block;padding:14px 0 16px}.rows b{display:block}
  .nx{--v:min(78vw,380px);padding-top:104px}.nx a{padding-bottom:calc(var(--v)*.866 + 76px)}.nx .q.fin{position:static}.nx .q.fin .nv{top:auto;bottom:76px}
  .cta{padding:104px var(--m) 72px}
+ .cta .bt{width:100%;justify-content:center}
 }
