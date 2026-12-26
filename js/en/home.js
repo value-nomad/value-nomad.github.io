@@ -87,9 +87,11 @@
       var aw=sm?vw-2*m:vw-W-gp-m;
       GC.push({ar:ar,h:h,ya:ya,aw:aw,maxW:maxW,Hm:Hm,fl:i%2&&!sm});
     });
+    /* 좁은 화면은 사진마다 크기가 달라지지 않게 네 사례가 모두 같은 창을 쓴다(원래 비율은 안에서 맞춘다) */
+    var FRH=GC.reduce(function(a,g){return Math.min(a,g.Hm)},1e4);
     REFIT=function(i,ar){
       var g=GC[i],Hm=g.Hm,W,H;
-      if(sm){H=Hm;W=H*ar;if(W>g.maxW){W=g.maxW;H=W/ar}}else{H=Math.min(g.Hm,g.Hm);W=H*ar;if(W>g.maxW){W=g.maxW;H=W/ar}}
+      if(sm){H=FRH;W=g.maxW}else{H=Math.min(g.Hm,g.Hm);W=H*ar;if(W>g.maxW){W=g.maxW;H=W/ar}}
       var aw=sm?vw-2*m:vw-W-gp-m;g.aw=aw;g.ar=ar;
       var fl=g.fl,yb=sm?hd+(small?4:18):hd+vh*.022,wy=sm?yb+g.h+(small?14:22):hd,wx=fl?vw-W:0,ax=sm||fl?m:W+gp,ay=sm?wy+H+(small?42:56):yb+g.h+vh*.026,c=cs[i];
       c.style.setProperty('--wx',wx+'px');c.style.setProperty('--wy',wy+'px');c.style.setProperty('--ww',W+'px');c.style.setProperty('--wh',H+'px');c.style.setProperty('--ax',ax+'px');c.style.setProperty('--aw',aw+'px');c.style.setProperty('--ay',ay+'px');c.style.setProperty('--xb',(ax-m)+'px');c.style.setProperty('--yb',yb+'px');$1('.an',c).style.width=aw+'px';c.style.setProperty('--ah',sm?'auto':(wy+H-ay)+'px');
@@ -137,7 +139,7 @@
   function lap(s){var a=at(1,0).at,b=at(5,0).at,c=at(6,3).at,e=at(7,0).at;return s<a?s/a:s<b?1+(s-a)/(b-a):s<c?2+(s-b)/(c-b):s<e?3:Math.min(1,(s-e)/(sum-e))}
   function set(i,t){
     var a=S[cur]||{k:-1},b=S[i];cur=i;from={p:now.p&&now.p.slice(),b:now.b};t0=t;
-    if(b.k>0&&b.k<5){fill(bx[b.k]);if(REFIT){var ar2=ARs[b.k-1][Math.min(b.n,ARs[b.k-1].length-1)];if(ar2!==LAR[b.k]){LAR[b.k]=ar2;REFIT(b.k-1,ar2)}}}if(late)fill(bx[b.k>5?5:b.k<4?b.k+1:0],b.k>6?9:b.k===6?-1:0);
+    if(b.k>0&&b.k<5){fill(bx[b.k]);if(REFIT){var ar2=ARs[b.k-1][Math.min(b.n-1,ARs[b.k-1].length-1)];if(ar2!==LAR[b.k]){LAR[b.k]=ar2;REFIT(b.k-1,ar2)}}}if(late)fill(bx[b.k>5?5:b.k<4?b.k+1:0],b.k>6?9:b.k===6?-1:0);
     var A=target(b,.5);dur=a.k<0?1:A.b&&a.k!==5&&b.k!==5?(a.k===b.k||now.b<1?420:360):b.k===5||a.k===5?500:480;
     if(!A.b){im=A.im;bx.forEach(function(x,n){x.classList.toggle('v',n===im)})}
     sc.forEach(function(e,n){e.classList.toggle('pre',n>b.k);e.classList.toggle('on',n===b.k);e.classList.toggle('post',n<b.k)});

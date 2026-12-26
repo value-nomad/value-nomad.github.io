@@ -52,8 +52,8 @@
 /* 지금 장면이 아닌 글도 숨기지 않고 가려만 둔다. 글쇠와 화면 읽기로는 언제나 닿는다 */
 .world .sc.on a{pointer-events:auto}
 .world .eye{display:block;position:absolute;inset:0;z-index:2;pointer-events:none;will-change:clip-path;overflow:hidden;background:var(--k)}
-.world .eye .bx{position:absolute;visibility:hidden;overflow:hidden;background:var(--f)}.world .eye .bx.v{visibility:visible}
-.world .eye img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.world .eye .bx{position:absolute;visibility:hidden;overflow:hidden;background:var(--w)}.world .eye .bx.v{visibility:visible}
+.world .eye img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain}
 .world .eye>b{position:absolute;inset:0;background:var(--k)}
 /* 한 가지 움직임: V 선 하나가 화면을 지나간다. 선 위는 다음 장면, 선 아래는 앞 장면이라 둘이 겹치지도 비지도 않는다 */
 .world .sc{clip-path:polygon(0% -16%,50% 0%,100% -16%,100% 100%,50% 116%,0% 100%);transition:clip-path .42s var(--out)}
