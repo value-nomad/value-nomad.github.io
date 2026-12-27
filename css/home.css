@@ -143,3 +143,6 @@
 .world .hd .lang [aria-current]{color:var(--w)}
 /* 머리글은 색을 뒤집어 그리므로, 흰 바탕에서 --g와 같은 진하기로 보이게 짝이 되는 회색을 쓴다 */
 .world .hd .lang a{color:var(--gd)}
+/* 첫 화면 V 창 사진이 아주 조금씩 다가온다. 움직임을 줄이도록 한 기기에서는 켜지 않는다 */
+@media(prefers-reduced-motion:no-preference){.world .eye>.bx:first-child.v img{animation:vv-drift 11s ease-in-out infinite alternate;transform-origin:50% 42%}
+@keyframes vv-drift{from{transform:scale(1.001)}to{transform:scale(1.04)}}}
