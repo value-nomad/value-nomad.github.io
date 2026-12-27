@@ -5,14 +5,14 @@
 (function(){
   var d=document,R=d.documentElement;if(!R.classList.contains('world'))return;
   /* 사진마다 원래 비율을 쓴다: 히어로 네 장, 사례 네 칸(첫 그림과 이어지는 그림들), 이야기 목록 */
-  var ARh=[.719,1.5,1.33,1.335],ARc=[1.335,1.5,1.5,1.33],ARs=[[1.335,1.564,1.335],[1.5,1.5,1.778],[1.5,1.325,1.555],[1.33,1.555]],ARt=[1.5,1.333,1,1.333];
+  var ARh=[1,1,1,1],ARc=[1.335,1.5,1.5,1.33],ARs=[[1.335,1.564,1.335],[1.5,1.5,1.778],[1.5,1.325,1.555],[1.33,1.555]],ARt=[1.5,1.333,1,1.333];
   var ENV={},TI=0,LAR=[0,1.335,1.5,1.5,1.33],REFIT=null;
   var $=function(q,r){return [].slice.call((r||d).querySelectorAll(q))},$1=function(q,r){return (r||d).querySelector(q)};
   var path=$1('.path'),stage=$1('.stage'),eye=$1('.eye'),sc=$('.sc'),cs=$('.case'),pr=$('.prob li'),tl=$('.tale li a'),wl=$('.way li'),rd=$1('.rd path'),go=$1('.go'),hdE=$1('.hd'),lapP=$1('.lap .p'),lapT=$1('.lap span'),yrA=$('.yr a'),yr2=$1('.yr2');
   /* 창에 차례로 열리는 그림. 첫 그림의 설명은 문서에 있다 */
-  var first=['town_map','tax_box','pet_wall','ball_lid'],more=[[['town_leaf','Leaflet divided into five colours'],['town_gate','Nameplate at the Bonghwangjae gate']],[['tax_play','Board with four tokens and a die'],['tax_58','Square 58: back to the start']],[['pet_dn','Dog guidebook'],['pet_acryl','Acrylic sign on the reception desk']],[['ball_set','12-ball and 3-ball boxes']]];
+  var first=['town_map_sq','tax_box','pet_wall','ball_lid'],more=[[['town_leaf','Leaflet divided into five colours'],['town_gate','Nameplate at the Bonghwangjae gate']],[['tax_play','Board with four tokens and a die'],['tax_58','Square 58: back to the start']],[['pet_dn','Dog guidebook'],['pet_acryl','Acrylic sign on the reception desk']],[['ball_set','12-ball and 3-ball boxes']]];
   /* 첫 화면: 넷이 한 번씩 열리고 마을스테이에서 멈춘다 */
-  var H=[['h_pet','Petpermint','Meritz Fire & Marine'],['h_tax','Tax Trip on a Slide','National Tax Service'],['h_ball','BallSight Pro 6000','Mtelli'],['town_map','Maeul Stay','Puzzle Lab']],hi=0;
+  var H=[['h_pet_sq','Petpermint','Meritz Fire & Marine'],['h_tax_sq','Tax Trip on a Slide','National Tax Service'],['h_ball_sq','BallSight Pro 6000','Mtelli'],['town_map_sq','Maeul Stay','Puzzle Lab']],hi=0;
   var cap=cs.map(function(c,i){return [$1('figcaption',c).textContent].concat(more[i].map(function(m){return m[1]}))}),capE=cs.map(function(c){return $1('figcaption',c)});
   function box(list,size){var b=d.createElement('div');b.className='bx';list.forEach(function(n,k){var i=new Image();i.alt='';i.decoding='async';i.sizes=size;i.n=n;if(k)i.className='pre';b.appendChild(i)});eye.appendChild(b);return b}
   var bx=[box(H.map(function(h){return h[0]}),'(max-width:767px) 110vw, 66vw')].concat(cs.map(function(c,i){return box([first[i]].concat(more[i].map(function(m){return m[0]})),'(max-width:767px) 100vw, 66vw')}),[box(tl.map(function(a){return a.dataset.im}),'42vw')]),blk=eye.appendChild(d.createElement('b'));
