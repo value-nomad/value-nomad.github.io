@@ -146,3 +146,8 @@
 /* 첫 화면 V 창 사진이 아주 조금씩 다가온다. 움직임을 줄이도록 한 기기에서는 켜지 않는다 */
 @media(prefers-reduced-motion:no-preference){.world .eye>.bx:first-child.v img{animation:vv-drift 11s ease-in-out infinite alternate;transform-origin:50% 42%}
 @keyframes vv-drift{from{transform:scale(1.001)}to{transform:scale(1.04)}}}
+/* 넓은 화면: 사례 창은 한 크기, 사진은 창을 채워 크롭한다. 캡션은 사진 왼쪽 아래 흰 꼬리표로 */
+@media(min-width:768px){
+ .world .eye img{object-fit:cover}
+ .world .case figcaption{top:calc(var(--wy) + var(--wh) - 44px);left:calc(max(var(--wx),var(--m)) + 16px);margin-top:0;background:#fff;color:#000;padding:5px 10px 4px;letter-spacing:0}
+}

@@ -89,9 +89,11 @@
     });
     /* 좁은 화면은 사진마다 크기가 달라지지 않게 네 사례가 모두 같은 창을 쓴다(원래 비율은 안에서 맞춘다) */
     var FRH=GC.reduce(function(a,g){return Math.min(a,g.Hm)},1e4);
+    /* 넓은 화면: 사진마다 크기를 달리하지 않고 화면 높이에 맞는 한 크기 창을 쓴다(남는 쪽은 가운데 맞춰 크롭) */
+    var DWu=sm?0:Math.max(300,vw-gp-m-Math.max(300,vw*.24)),DHu=sm?0:Math.max(200,vh-hd-44);
     REFIT=function(i,ar){
       var g=GC[i],Hm=g.Hm,W,H;
-      if(sm){H=FRH;W=g.maxW}else{H=Math.min(g.Hm,g.Hm);W=H*ar;if(W>g.maxW){W=g.maxW;H=W/ar}}
+      if(sm){H=FRH;W=g.maxW}else{W=DWu;H=DHu}
       var aw=sm?vw-2*m:vw-W-gp-m;g.aw=aw;g.ar=ar;
       var fl=g.fl,yb=sm?hd+(small?4:18):hd+vh*.022,wy=sm?yb+g.h+(small?14:22):hd,wx=fl?vw-W:0,ax=sm||fl?m:W+gp,ay=sm?wy+H+(small?42:56):yb+g.h+vh*.026,c=cs[i];
       c.style.setProperty('--wx',wx+'px');c.style.setProperty('--wy',wy+'px');c.style.setProperty('--ww',W+'px');c.style.setProperty('--wh',H+'px');c.style.setProperty('--ax',ax+'px');c.style.setProperty('--aw',aw+'px');c.style.setProperty('--ay',ay+'px');c.style.setProperty('--xb',(ax-m)+'px');c.style.setProperty('--yb',yb+'px');$1('.an',c).style.width=aw+'px';c.style.setProperty('--ah',sm?'auto':(wy+H-ay)+'px');
