@@ -53,7 +53,7 @@
 .world .sc.on a{pointer-events:auto}
 .world .eye{display:block;position:absolute;inset:0;z-index:2;pointer-events:none;will-change:clip-path;overflow:hidden;background:var(--k)}
 .world .eye .bx{position:absolute;visibility:hidden;overflow:hidden;background:var(--w)}.world .eye .bx.v{visibility:visible}
-.world .eye img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain}
+.world .eye img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
 .world .eye>b{position:absolute;inset:0;background:var(--k)}
 /* 한 가지 움직임: V 선 하나가 화면을 지나간다. 선 위는 다음 장면, 선 아래는 앞 장면이라 둘이 겹치지도 비지도 않는다 */
 .world .sc{clip-path:polygon(0% -16%,50% 0%,100% -16%,100% 100%,50% 116%,0% 100%);transition:clip-path .42s var(--out)}
@@ -87,7 +87,7 @@
 .tale .q{color:transparent}
 .world .case .wn{position:absolute;left:var(--wx);top:var(--wy);width:var(--ww);height:var(--wh);aspect-ratio:auto;pointer-events:none!important}
 .world .wn img{display:none}.world .case.on.open .wn{pointer-events:auto!important}
-.world figcaption{position:absolute;left:max(var(--wx),var(--m));top:calc(var(--wy) + var(--wh));opacity:0;transition:opacity .2s;margin-top:14px;white-space:nowrap}
+.world figcaption{position:absolute;left:calc(max(var(--wx),var(--m)) + 16px);top:calc(var(--wy) + var(--wh) - 42px);opacity:0;transition:opacity .2s;margin-top:0;background:#fff;color:#000;padding:5px 10px 4px;white-space:nowrap}
 .world .case.on.open figcaption{opacity:1;transition:opacity .3s .24s}
 .world .an{position:absolute;left:var(--ax);top:var(--ay);width:var(--aw);height:var(--ah);padding:0}
 .world .an{opacity:0!important;transition:opacity .2s}.world .case.on:not(.open) .an a{pointer-events:none}.world .case.on.open .an{opacity:1!important;transition:opacity .28s .14s}
@@ -130,7 +130,7 @@
  .world .lo{bottom:26px;right:var(--m)}.lo .sm{margin-top:4px}.world .hero .bt{margin-top:14px;min-height:52px}
  .world .hero .Q,.world .ct .Q{top:calc(var(--hd) + 1.4svh)}
  .world .an{display:block}.world .an .by{margin-top:8px;line-height:1.5}.world .an>div{margin:0}
- .world figcaption{margin-top:9px;padding:0}
+ 
  .world .prob li+li{margin-top:min(34px,4.4svh)}
  .world .way .t1{line-height:1.45}.world .way .ln{margin-top:4px}
  .world .who .Q,.world .tale .Q{top:calc(var(--hd) + 2svh)}.world .who>p{top:calc(var(--hd) + 2svh + var(--qm)*2.32 + 10px)}
@@ -146,8 +146,5 @@
 /* 첫 화면 V 창 사진이 아주 조금씩 다가온다. 움직임을 줄이도록 한 기기에서는 켜지 않는다 */
 @media(prefers-reduced-motion:no-preference){.world .eye>.bx:first-child.v img{animation:vv-drift 11s ease-in-out infinite alternate;transform-origin:50% 42%}
 @keyframes vv-drift{from{transform:scale(1.001)}to{transform:scale(1.04)}}}
-/* 넓은 화면: 사례 창은 한 크기, 사진은 창을 채워 크롭한다. 캡션은 사진 왼쪽 아래 흰 꼬리표로 */
-@media(min-width:768px){
- .world .eye img{object-fit:cover}
- .world .case figcaption{top:calc(var(--wy) + var(--wh) - 44px);left:calc(max(var(--wx),var(--m)) + 16px);margin-top:0;background:#fff;color:#000;padding:5px 10px 4px;letter-spacing:0}
-}
+/* 좁은 화면에서는 꼬리표 글자를 조금 작게 */
+@media(max-width:767px){.world figcaption{left:calc(max(var(--wx),var(--m)) + 10px);top:calc(var(--wy) + var(--wh) - 36px);padding:4px 8px 3px;font-size:13px}}

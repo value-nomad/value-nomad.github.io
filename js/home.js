@@ -81,7 +81,7 @@
     /* 사진 비율마다 창의 너비·높이를 정한다. 두루마리 너비 limit 안에서 비율대로 */
     cs.forEach(function(c,i){
       var ar=ARc[i],qs=$1('.qs',c),h=$1('h3',c).offsetHeight*kb,ya=hd+(vh-hd-(qs.offsetHeight))*.46,an=$1('.an',c).offsetHeight;
-      var maxW=mx,ymin=(small?4:18),room=sm?vh-(hd+ymin)-h-(small?14:22)-(small?42:56)-an-10:wh0;
+      var maxW=mx,ymin=(small?4:18),room=sm?vh-(hd+ymin)-h-(small?14:22)-(small?18:56)-an-10:wh0;
       var Hm=Math.max(120,Math.min(wh0,room)),W,H;
       if(sm){H=Hm;W=H*ar;if(W>maxW){W=maxW;H=W/ar}}else{H=Hm;W=H*ar;if(W>maxW){W=maxW;H=W/ar}}
       var aw=sm?vw-2*m:vw-W-gp-m;
@@ -95,7 +95,7 @@
       var g=GC[i],Hm=g.Hm,W,H;
       if(sm){H=FRH;W=g.maxW}else{W=DWu;H=DHu}
       var aw=sm?vw-2*m:vw-W-gp-m;g.aw=aw;g.ar=ar;
-      var fl=g.fl,yb=sm?hd+(small?4:18):hd+vh*.022,wy=sm?yb+g.h+(small?14:22):hd,wx=fl?vw-W:0,ax=sm||fl?m:W+gp,ay=sm?wy+H+(small?42:56):yb+g.h+vh*.026,c=cs[i];
+      var fl=g.fl,yb=sm?hd+(small?4:18):hd+vh*.022,wy=sm?yb+g.h+(small?14:22):hd,wx=fl?vw-W:0,ax=sm||fl?m:W+gp,ay=sm?wy+H+(small?20:56):yb+g.h+vh*.026,c=cs[i];
       c.style.setProperty('--wx',wx+'px');c.style.setProperty('--wy',wy+'px');c.style.setProperty('--ww',W+'px');c.style.setProperty('--wh',H+'px');c.style.setProperty('--ax',ax+'px');c.style.setProperty('--aw',aw+'px');c.style.setProperty('--ay',ay+'px');c.style.setProperty('--xb',(ax-m)+'px');c.style.setProperty('--yb',yb+'px');$1('.an',c).style.width=aw+'px';c.style.setProperty('--ah',sm?'auto':(wy+H-ay)+'px');
       G.b[i]=[wx,wy,W,H];px(bx[i+1],{left:wx,top:wy,width:W,height:H});
     };
