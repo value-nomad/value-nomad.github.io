@@ -1,8 +1,6 @@
-/* 안쪽 페이지: 그림이 화면 아래 22% 선을 넘으면 V로 열린다. End 키나 검색으로 건너뛰어 지나친 그림도 열린다 */
+/* 안쪽 페이지: 사례 차례, 다음 사례로 이어지는 사진 */
 (function(){
-  var d=document,rv=[].slice.call(d.querySelectorAll('.rv')),tk;
-  function open(){tk=0;rv=rv.filter(function(e){if(e.getBoundingClientRect().top>innerHeight*.78)return true;e.classList.add('in')})}
-  addEventListener('scroll',function(){tk=tk||requestAnimationFrame(open)},{passive:true});addEventListener('resize',open);addEventListener('load',open);open();
+  var d=document;
   /* 다음 작업으로 갈 때, 누른 창이 다음 페이지의 첫 창으로 이어진다 */
   [].slice.call(d.querySelectorAll('a[data-win]')).forEach(function(a){a.addEventListener('click',function(){var o=d.querySelector('.open .win'),w=a.querySelector('.vw,.nv');if(o)o.style.viewTransitionName='none';if(w)w.style.viewTransitionName='win'})});
   addEventListener('pageshow',function(e){if(e.persisted)[].slice.call(d.querySelectorAll('.open .win,.vw,.nv')).forEach(function(x){x.style.viewTransitionName=''})});

@@ -1,13 +1,13 @@
 /* 사례 페이지. 첫 화면은 홈에서 열린 창 그대로다: 화면 끝에 붙은 4:3 창, 그 옆에 질문과 답 */
-.open{--qb:min(3.35vw,56px,5.8svh);--t1:min(1.95vw,32px,3.5svh);--wh:min(49.5vw,calc(100svh - 138px));display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 max(36px,3.4vw);padding-right:var(--m)}
+.open{--qb:min(2.3vw,36px,4.6svh);--t1:min(1.5vw,23px,3svh);--wh:min(47vw,calc(100svh - 138px));display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 max(36px,3.4vw);padding-right:var(--m)}
 .open.fl{grid-template-columns:minmax(0,1fr) auto;padding:0 0 0 var(--m)}.open.fl figure{order:2}
 .open .win{height:var(--wh);width:auto;aspect-ratio:auto;view-transition-name:win}.open .win img{height:100%;width:auto;max-width:none}.open figcaption{margin-left:var(--m)}.open.fl figcaption{margin-left:0}
 .open .hx{display:flex;flex-direction:column;height:var(--wh)}.open h1{margin:4px 0 min(24px,2.6svh)}.open .by{margin-top:auto}.open .by b{font-weight:600}.open .hx .ln{margin-bottom:-10px}
 .info{padding:72px var(--m) 0}
 
 /* 물은 것: 홈의 검은 방과 같은 방. 바닥이 V로 다음 장면을 가리킨다 */
-.room{background:var(--k);color:var(--w);margin-top:192px;padding:48px 0 calc(96px + 9vw);clip-path:polygon(0 0,100% 0,100% calc(100% - 9vw),50% 100%,0 calc(100% - 9vw))}
-.room .Q{line-height:1.1;margin-top:-.08em}.room .s>p{grid-column:1/3}.room h2{grid-column:1/3;margin-bottom:24px}
+.room{background:var(--k);color:var(--w);margin-top:144px;padding:48px 0 calc(96px + 9vw);clip-path:polygon(0 0,100% 0,100% calc(100% - 9vw),50% 100%,0 calc(100% - 9vw))}
+.room .Q{line-height:1.16;margin-top:-.08em}.room .s>p{grid-column:1/3}.room h2{grid-column:1/3;margin-bottom:24px}
 .room .pr{grid-column:2;margin-top:48px}.room table{margin-top:72px;width:100%;border-collapse:collapse;text-align:left}
 .room th{font-weight:400;color:var(--l);padding-bottom:10px}.room td{width:50%;padding:12px 0 13px;border-top:1px solid var(--g);font-size:var(--t1);line-height:1.46;letter-spacing:-.028em}.room td+td{font-weight:600}
 
@@ -27,20 +27,20 @@
 .pics .row{display:flex;gap:24px;align-items:flex-end}
 .pics .row figure{flex:var(--ar,1) 1 0;min-width:0;margin:0}
 .pics .row.single{justify-content:center}
-.pics .row.single figure{flex:0 1 auto;width:min(100%,64vw)}
+.pics .row.single figure{flex:0 1 auto;width:min(100%,72vw)}
 figcaption b{font-weight:600;color:var(--k);margin-right:10px}
 .back .rows{margin-top:-18px}
 @media(max-width:940px){.wd button{grid-template-columns:36px 1fr}.wd span{grid-column:2}}
 @media(max-width:940px),(max-aspect-ratio:11/10){
- .open,.open.fl{--qb:min(7.4vw,46px);--t1:min(4.9vw,28px);--wh:min(75vw,58svh);display:block;padding:0}
+ .open,.open.fl{--qb:min(6.2vw,36px);--t1:min(4.7vw,23px);--wh:min(75vw,58svh);display:block;padding:0}
  .open .hx{height:auto;padding:0 var(--m)}.open figure{margin-top:20px}.open figcaption,.open.fl figcaption{margin-left:var(--m)}.open .win{width:100%;height:auto}.open .win img{width:100%;height:auto}
  .open .by{margin-top:18px}.open{display:flex!important;flex-direction:column-reverse}.open.fl figure{order:0}
 }
 @media(max-width:767px){
  .info{padding-top:40px}
- .room{margin-top:88px;padding:24px 0 calc(64px + 14vw);clip-path:polygon(0 0,100% 0,100% calc(100% - 14vw),50% 100%,0 calc(100% - 14vw))}.room .Q{font-size:min(12vw,64px)}.room .pr{margin-top:28px}.room table{margin-top:36px}
+ .room{margin-top:88px;padding:24px 0 calc(64px + 14vw);clip-path:polygon(0 0,100% 0,100% calc(100% - 14vw),50% 100%,0 calc(100% - 14vw))}.room .Q{font-size:min(8vw,42px)}.room .pr{margin-top:28px}.room table{margin-top:36px}
  .mk5{display:block;margin-top:48px}.sy{width:min(72%,280px);margin-bottom:36px}.wd button{padding:13px 0;gap:0 14px}
- .pics{gap:48px;padding-top:28px}.pics .row{gap:12px}.pics .row.single figure{width:100%}
+ .pics{gap:40px;padding-top:28px}.pics .row{display:block}.pics .row figure+figure{margin-top:40px}.pics .row .win,.pics .row .og{margin:0 calc(var(--m)*-1)}.pics .row.single figure{width:100%}
  .back .rows{margin-top:0}
 }
 

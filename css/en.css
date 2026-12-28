@@ -1,33 +1,28 @@
 /* English pages: wider words need slightly looser tracking, and the longest titles are set a step smaller where needed */
 html[lang="en"] body{word-break:normal;overflow-wrap:anywhere;letter-spacing:-.004em}
-html[lang="en"] .Q{letter-spacing:-.03em}
+html[lang="en"] .Q{letter-spacing:-.026em}
 html[lang="en"] .hd nav{gap:28px}
 html[lang="en"] .hd nav a{white-space:nowrap}
 @media(max-width:1100px){html[lang="en"] .hd nav{gap:20px}}
-@media(max-width:940px){html[lang="en"] .tv h1{width:auto;max-width:9em}}
-html[lang="en"] .hero .Q{letter-spacing:-.035em}
-html[lang="en"] .case .Q{letter-spacing:-.032em}
 html[lang="en"] .say b{letter-spacing:.01em}
 html[lang="en"] .nmz li{white-space:normal}
-html[lang="en"] .hero .Q{font-size:calc(var(--qh)*.82)}
-html[lang="en"] .hero .Q.w{letter-spacing:-.032em}
+html[lang="en"] .hero .Q{font-size:calc(var(--qh)*.88)}
 html[lang="en"] .who li{white-space:normal}
 @media(max-width:480px){html[lang="en"] .flt button{white-space:normal;text-align:left}}
-html[lang="en"] .tale li span{white-space:normal}
 html[lang="en"] .an .ln,html[lang="en"] .rows .ln,html[lang="en"] footer .ln{white-space:normal}
 /* 홈: 영문은 한 줄이 길어서 가장 긴 줄("the ball is different?")이 화면 안에 드는 크기로 맞춘다 */
-html[lang="en"].world .hero .Q{font-size:min(var(--qh)*.82,8.7svh)}
+html[lang="en"].world .hero .Q{font-size:calc(var(--qh)*.88)}
 html[lang="en"].world .way .Q{font-size:calc(var(--qm)*.84)}
-html[lang="en"].world .prob .Q{font-size:min(var(--qm)*.78,5.6svh)}
 html[lang="en"].world .hero .lo{max-width:50vw}
-@media(max-width:999px),(max-aspect-ratio:11/10){html[lang="en"].world{--qa:min(10vw,120px,calc((100svh - 320px)/3.3));--qh:calc(var(--qa)*.94)}}
-@media(max-width:767px){html[lang="en"].world{--qa:min(10.2vw,72px,calc((100svh - 330px)/3.3));--qh:calc(var(--qa)*1.27)}html[lang="en"].world .prob .Q{font-size:min(7.6vw,40px,3.7svh)}html[lang="en"].world .hero .lo{max-width:none}html[lang="en"].world .way .Q{font-size:var(--qm)}}
-@media(max-width:767px){html[lang="en"].world .hero .Q{font-size:calc(var(--qh)*.82)}}
+@media(max-width:999px),(max-aspect-ratio:11/10){html[lang="en"].world{--qh:var(--qa)}}
+@media(max-width:767px){html[lang="en"].world{--qh:var(--qa)}html[lang="en"].world .hero .lo{max-width:none}html[lang="en"].world .way .Q{font-size:var(--qm)}}
+@media(max-width:767px){html[lang="en"].world .hero .Q{font-size:calc(var(--qh)*.88)}}
 /* 낮은 전화 화면: 함께한 곳 이름이 길어서 글과 줄 사이를 줄인다 */
-@media(max-width:767px) and (max-height:720px){html[lang="en"].world .who .Q{font-size:7vw}html[lang="en"].world .who>p{top:calc(var(--hd) + 2svh + 7vw*2.32 + 6px);font-size:var(--t3);line-height:1.4}html[lang="en"].world .who dl{bottom:58px}html[lang="en"].world .who dl div{padding:6px 0}html[lang="en"].world .who dd ul{font-size:var(--t3);line-height:1.5;gap:0 .7em}html[lang="en"].world .who>.ln{bottom:10px}}
-/* 좁은 전화 화면: 머리글의 문의와 메뉴가 화면 안에 들도록 사이를 좁히고, 320에서는 SELF · TO · EGO 표시를 뺀다 */
+@media(max-width:767px) and (max-height:720px){html[lang="en"].world .who .Q{font-size:min(6.6vw,34px)}html[lang="en"].world .who>p{top:calc(var(--hd) + 2svh + 7vw*2.32 + 6px);font-size:var(--t3);line-height:1.4}html[lang="en"].world .who dl{bottom:58px}html[lang="en"].world .who dl div{padding:6px 0}html[lang="en"].world .who dd ul{font-size:var(--t3);line-height:1.5;gap:0 .7em}html[lang="en"].world .who>.ln{bottom:10px}}
+/* 좁은 전화 화면: 머리글의 문의와 메뉴가 화면 안에 들도록 사이를 좁히고 */
 @media(max-width:480px){html[lang="en"] .hd nav{gap:12px}html[lang="en"] .hd .q2{padding:0 14px}}
-@media(max-width:374px){html[lang="en"].world .hd .lap{display:none}html[lang="en"] .hd nav{gap:9px}html[lang="en"] .hd .q2{padding:0 11px}}
-@media(max-width:767px) and (max-height:720px){html[lang="en"].world .hero .sm{display:none}}
+@media(max-width:374px){html[lang="en"] .hd nav{gap:9px}html[lang="en"] .hd .q2{padding:0 11px}}
 /* 홈이 아닌 쪽의 큰 제목은 줄 길이를 고르게 나눈다 */
 html[lang="en"]:not(.world) .Q{text-wrap:balance}
+
+@media(max-width:767px){html[lang="en"].world .who>p{top:calc(var(--hd) + 2svh + var(--qm)*2.42 + 10px)}html[lang="en"].world .who dl div{padding:min(12px,1.4svh) 0}html[lang="en"].world .who dd ul{font-size:min(17px,2svh);line-height:1.6}html[lang="en"].world .who .nm{padding:8px 0;margin:-8px 0}}

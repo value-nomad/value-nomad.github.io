@@ -14,11 +14,11 @@
 .four .row{display:flex;gap:24px;align-items:flex-end}
 .four .row li{flex:var(--ar,1) 1 0;min-width:0;margin:0}
 .four a{display:block}.four a>*{display:block}.four .Q{margin:20px 0 14px;min-height:2.44em}.four b{font-weight:600}.four .lk{margin-top:10px}
-.all{padding:192px var(--m) 0}.all>.t1{max-width:34em;margin-top:24px}
+.all{padding:168px var(--m) 0}.all>.t1{max-width:34em;margin-top:24px}
 .g{padding-top:96px;scroll-margin-top:0}.g h3{font-weight:600;margin-bottom:18px}
 .g table{width:100%;border-collapse:collapse;text-align:left}.g tbody tr{border-top:1px solid var(--l)}.g tbody tr:last-child{border-bottom:1px solid var(--l)}
 .g td,.g tbody th{padding:12px 24px 13px 0;font-weight:400;vertical-align:baseline}.g .y{width:16.6%;color:var(--g)}.g .c{width:25%}.g .f{width:8.4%;color:var(--g);padding-right:0;white-space:nowrap}
-.g .has th{font-weight:600}.g .ln{min-height:0;white-space:normal}
+.g .has th{font-weight:600}.g .ln{min-height:44px;margin:-10px 0;white-space:normal}
 .g .more{min-height:56px}.g .more[aria-expanded=true]::after{transform:rotate(180deg)}
 .js .g.cut tr:nth-child(n+9){display:none}
 @media(max-width:767px){
