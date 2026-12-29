@@ -114,6 +114,9 @@
 .world .ct .ln{margin:10px 0 -6px}
 .world footer{padding-top:88px}
 .mk{position:absolute;left:0;width:1px;pointer-events:none}
+.sn{position:absolute;left:0;width:1px;height:1px;pointer-events:none}
+/* 손으로 미는 화면: 한 번 밀면 한 장면에서 멈춘다. 마지막 장면은 바닥글 끝까지 한 칸이라 그 안에서는 그대로 굴러간다 */
+@media(hover:none) and (pointer:coarse){html.world{scroll-snap-type:y mandatory}.world .sn{scroll-snap-align:start;scroll-snap-stop:always}}
 .ms *{transition:none!important}.ms .qs{transform:none!important}
 
 @media(max-width:999px),(max-aspect-ratio:11/10){

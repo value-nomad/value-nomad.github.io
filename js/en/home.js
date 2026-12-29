@@ -1,5 +1,6 @@
 /* 점 하나가 홈을 걷는다: 물음표의 점이 사진으로 열리고, 다음 질문의 점에서 다음 사진이 열린다
-   · 지금 어느 장면인지는 스크롤 값만 보고 정한다. 스크롤을 막거나 붙잡지 않는다
+   · 지금 어느 장면인지는 스크롤 값만 보고 정한다
+   · 한 번 쓸거나 휠을 한 칸 굴리면 한 장면만 넘어간다. 스크롤 막대와 바닥글은 브라우저 그대로다
    · 사례는 두 가지다. 사진이 화면을 채우는 것(.wide)과 질문 옆에 3:2 사진을 통째로 두는 것
    · 화면을 채울 때도 로고와 물건은 잘리지 않는다. 바탕만 조금 가려진다
    · 장면이 바뀌면 점은 정해진 시간 안에(360~500ms, 모두 ease-out) 다음 모양으로 간다. 되돌아가면 거기서 바로 되돌아간다 */
@@ -34,8 +35,11 @@
   var S=[{k:0,n:0,len:.5}],sum=0;
   cs.forEach(function(c,i){bx[i+1].L.forEach(function(x,n){S.push({k:i+1,n:n+1,len:n?.44:.5})})});
   S.push({k:K+1,n:0,len:.7},{k:K+2,n:0,len:.6},{k:K+3,n:0,len:.35});
-  S.forEach(function(s){s.at=sum;sum+=s.len});
+  /* 손으로 미는 화면은 장면 사이를 두 배로 벌린다. 크게 밀어도 한 장면이다 */
+  var far=matchMedia('(hover:none) and (pointer:coarse)').matches?2:1;if(far>1)S[0].len*=.35;S.forEach(function(s){s.len*=far;s.at=sum;sum+=s.len});
   var at=function(k,n){for(var i=0;i<S.length;i++)if(S[i].k===k&&S[i].n===n)return S[i]};
+  /* 장면마다 멈추는 곳. 첫 장면은 맨 위, 마지막 장면은 바닥글 바로 앞 */
+  var foot=$1('footer'),land=function(i){return Math.round((i<1?0:i>=S.length-1?sum:S[i].at+S[i].len/2)*vh)},sn=S.map(function(){var e=d.createElement('span');e.className='sn';path.appendChild(e);return e});
 
   var vw,vh,hd,small,mid,G={},ASC=1950,DSC=494;
   function dot(sp){var f=parseFloat(getComputedStyle(sp).fontSize)/2048,r=sp.getBoundingClientRect(),o=stage.getBoundingClientRect(),base=r.top+(r.height-(ASC+DSC)*f)/2+ASC*f-o.top;return {cx:r.left-o.left+527*f,top:base-355.7*f,w:480*f,base:base,f:f*2048}}
@@ -77,7 +81,7 @@
   function px(e,o){for(var k in o)e.style[k]=typeof o[k]==='number'?o[k].toFixed(1)+'px':o[k]}
   function lay(){
     vw=stage.clientWidth;vh=stage.clientHeight;small=vw<768;mid=!small&&(vw<1000||vw/vh<1.1);hd=small?64:72;var m=parseFloat(getComputedStyle($1('.hd')).paddingLeft);
-    path.style.height=(sum+1)*vh+'px';
+    path.style.height=(sum+1)*vh+'px';sn.forEach(function(e,i){e.style.top=land(i)+'px'});sn[sn.length-1].style.height=vh+foot.offsetHeight+'px';
     stage.classList.add('ms');
     var o=stage.getBoundingClientRect().top,sm=small||mid;ENV={small:small,mid:mid,vw:vw,vh:vh,hd:hd,m:m,o:o};
     heroFit();
@@ -161,7 +165,38 @@
   function wake(){if(!run){run=1;requestAnimationFrame(frame)}}
   var late=0;addEventListener('load',function(){setTimeout(function(){late=1;var b=S[cur]||S[0];if(b.k<K)fill(bx[b.k+1],0)},700)});
   addEventListener('scroll',wake,{passive:true});
-  function re(){lay();from={p:null,b:1};now={p:null,b:1};var c=cur;cur=-1;wake()}
+
+  /* 한 번에 한 장면. 트랙패드는 손을 뗀 뒤에도 관성으로 값이 계속 들어오므로, 넘긴 다음에는 값이 다시 커질 때(새로 쓸 때)만 또 넘긴다.
+     휠을 멈추지 않고 굴리면 .9초에 한 장면씩, 손을 떼지 않고 계속 쓸면 1.7초에 한 장면씩 간다. 가로로 쓸기, 확대, 메뉴가 열린 때는 건드리지 않는다 */
+  var go2=function(y){scrollTo({top:y,behavior:'instant'})},g={t:-1e4,s:-1e4,h:0,l:0,b:0,d:0,q:[],acc:0,f:0,low:0,pk:0,used:false,free:false};
+  var here=function(){var s=Math.max(0,Math.min(sum,scrollY/vh)),i=S.length-1;while(i&&S[i].at>s)i--;return i};
+  function step(dir){var n=here()+dir;if(n<0||n>=S.length)return false;go2(land(n));wake();return true}
+  addEventListener('wheel',function(e){
+    if(e.ctrlKey||e.metaKey||!e.deltaY||Math.abs(e.deltaX)>Math.abs(e.deltaY)||$1('dialog[open]'))return;
+    var dy=e.deltaY*(e.deltaMode===1?32:e.deltaMode===2?vh:1),dir=dy>0?1:-1,t=e.timeStamp,gap=t-g.t,end=Math.round(sum*vh),below=scrollY>end+1,past=t-g.s,nu=dir!==g.d||gap>160&&(!g.used||gap>320||Math.abs(dy)===g.l||past>480&&Math.abs(dy)>g.f*gap/12);
+    /* 빠르기는 최근 .15초 동안 들어온 값의 평균. 브라우저가 잠깐 멈칫한 뒤 한꺼번에 들어온 값은 새로 쓴 것으로 보지 않는다 */
+    if(!nu&&gap>90&&g.f>=4)g.b=1;
+    g.t=t;g.l=Math.abs(dy);if(nu)g.q=[];g.q.push([t,Math.abs(dy)*Math.min(1,150/gap)]);if(gap>50)g.h=t+150;while(t-g.q[0][0]>150)g.q.shift();g.f=g.q.reduce(function(a,x){return a+x[1]},0)*16/150;
+    if(g.b&&t>g.h){g.b=0;g.low=g.f;g.pk=Math.max(g.pk,g.f)}
+    if(!nu&&g.used){nu=past>480&&t>g.h&&g.f>g.low*1.7+6||past>(g.q.length<5?900:1700)&&g.f>g.pk*.72;if(past<=480&&g.f>=g.pk)g.pk=g.low=g.f;else if(t>g.h)g.low=Math.min(g.low,g.f)}
+    if(nu){if(gap>500||dir!==g.d||g.used)g.acc=0;g.d=dir;g.used=g.free=false;g.pk=g.low=g.f}
+    /* 바닥글: 그대로 굴러가고, 올라올 때는 마지막 장면에서 한 번 멈춘다 */
+    if(below){if(dir<0&&scrollY+dy<end){e.preventDefault();go2(end);g.used=true;g.s=t}else g.free=true;return}
+    if(g.free||nu&&(dir>0?here()===S.length-1:here()===0)){g.free=true;if(dir>0&&scrollY<end)go2(end);return}
+    e.preventDefault();if(g.used)return;
+    g.acc+=Math.abs(dy);if(g.acc<8||t-g.s<300)return;
+    if(step(dir)){g.used=true;g.s=t;g.pk=g.low=g.f;g.acc=0}
+  },{passive:false});
+  var ks=0;
+  addEventListener('keydown',function(e){
+    if(e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey||$1('dialog[open]'))return;
+    var k=e.key,dir=k==='PageDown'||k==='ArrowDown'||k===' '&&!e.shiftKey?1:k==='PageUp'||k==='ArrowUp'||k===' '&&e.shiftKey?-1:0,end=Math.round(sum*vh);
+    if(!dir||k===' '&&e.target.closest('button,input,textarea,select'))return;
+    if(scrollY>end+1){if(dir<0&&k!=='ArrowUp'){e.preventDefault();go2(end);ks=e.timeStamp}return}
+    if(dir>0&&here()===S.length-1){if(scrollY<end)go2(end);if(e.repeat)e.preventDefault();return}
+    if(dir<0&&!here())return;
+    e.preventDefault();if(e.timeStamp-ks<(e.repeat?620:120))return;ks=e.timeStamp;step(dir)});
+  function re(){var c=cur,keep=c>0&&vh&&scrollY<=sum*vh+1;lay();if(keep)go2(land(c));from={p:null,b:1};now={p:null,b:1};cur=-1;wake()}
   var rw=innerWidth,rh=innerHeight;addEventListener('resize',function(){if(innerWidth!==rw||Math.abs(innerHeight-rh)>120){rw=innerWidth;rh=innerHeight;re()}});
   /* 글꼴이 오고 배치가 끝난 다음에 무대를 연다. 글꼴이 늦으면 1.5초 뒤에 먼저 열고, 온 다음 다시 잰다 */
   var begun=0;function begin(){if(begun)return;begun=1;start=performance.now();re();stage.classList.add('rdy');var n=performance.getEntriesByType('navigation')[0],h=location.hash&&d.getElementById(location.hash.slice(1));if(h&&(!n||n.type==='navigate'))scrollTo(0,h.getBoundingClientRect().top+scrollY)}
@@ -173,7 +208,7 @@
   cs.forEach(function(c,i){$('a',c).forEach(function(a){if(a.hasAttribute('data-win'))a.addEventListener('click',function(){bx[i+1].style.viewTransitionName='win'})})});touch(go);
   yrA.forEach(function(a,i){function on(e){if(e&&e.pointerType&&e.pointerType!=='mouse')return;hold=i;fill(bx[0],i);show(bx[0],i);name(i);wake()}function off(){if(hold===i){hold=-1;if(hi<H.length)show(bx[0],hi);name(hi);wake()}}a.addEventListener('pointerenter',on);a.addEventListener('pointerleave',off);a.addEventListener('focus',function(){if(a.matches(':focus-visible')){hold=i;fill(bx[0],i);show(bx[0],i);name(i)}});a.addEventListener('blur',off)});
   addEventListener('pageshow',function(e){if(e.persisted)bx.forEach(function(b){b.style.viewTransitionName=''})});
-  $1('.hero .bt').addEventListener('click',function(e){e.preventDefault();scrollTo({top:(at(1,1).at+.06)*vh,behavior:'smooth'})});
+  $1('.hero .bt').addEventListener('click',function(e){e.preventDefault();go2(land(S.indexOf(at(1,1))))});
   /* 글쇠로 옮겨 다닐 때 그 장면까지 간다 */
-  sc.forEach(function(c,k){c.addEventListener('focusin',function(e){var n=k>0&&k<=K?1:0,t=at(k,n),b=S[cur];if(!e.target.matches(':focus-visible')||b.k===k&&(k<1||k>K||b.n))return;scrollTo(0,(t.at+(t.at?.06:0))*vh)})});
+  sc.forEach(function(c,k){c.addEventListener('focusin',function(e){var n=k>0&&k<=K?1:0,t=at(k,n),b=S[cur];if(!e.target.matches(':focus-visible')||b.k===k&&(k<1||k>K||b.n))return;go2(land(S.indexOf(t)))})});
 })();
