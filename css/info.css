@@ -8,7 +8,7 @@
 .lt .p{stroke:var(--k);stroke-dasharray:3 3;stroke-dashoffset:3}.lt i{position:absolute;left:10%;top:11.6%;width:80%;aspect-ratio:1/.866;background:var(--k);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:50% 38%;transition:transform .48s var(--out)}
 .lt span{position:absolute;font-family:Mont,Montserrat,sans-serif;font-weight:400;font-size:var(--t1);color:var(--g);transition:color .24s}.lt .now{color:var(--k)}.lt .a{left:0;bottom:calc(100% + 12px)}.lt .b{right:0;bottom:calc(100% + 12px)}.lt .c{left:calc(50% + 28px);bottom:-2%}
 .st{padding:14svh 0 18svh}.st+.st{border-top:1px solid var(--l)}.st:first-child{padding-top:10svh}
-.st h2 span{display:block;font-family:Mont,Montserrat,sans-serif;font-weight:400;letter-spacing:-.02em}.st>.t1{margin-top:20px}.st .dl{margin-top:48px}.st .dl>div{grid-template-columns:1fr;gap:4px}.st .dl dt{font-size:var(--t1);line-height:1.42;letter-spacing:-.028em}.st .dl dd{color:var(--g)}.st .dl b{font-family:Mont,Montserrat,sans-serif;font-weight:400;margin-left:10px;letter-spacing:0}
+.st h2 span{display:block;font-family:Mont,Montserrat,sans-serif;font-weight:400;letter-spacing:-.012em}.st>.t1{margin-top:20px}.st .dl{margin-top:48px}.st .dl>div{grid-template-columns:1fr;gap:4px}.st .dl dt{font-size:var(--t1);line-height:1.42;letter-spacing:-.016em}.st .dl dd{color:var(--g)}.st .dl b{font-family:Mont,Montserrat,sans-serif;font-weight:400;margin-left:10px;letter-spacing:0}
 .gv{margin-top:36px}.gv div{display:grid;grid-template-columns:7.4em minmax(0,1fr);gap:0 20px;border-top:1px solid var(--l);padding:13px 0 15px}.gv dt{font-weight:600}
 
 /* 도식: 브랜드 가이드의 그리는 법. 선 2px, 기울기 60°, 곡선 없음, 검은 면 하나가 볼 곳 */
@@ -29,7 +29,7 @@
 @media(max-width:767px){.dl .pic{margin:16px 0 6px}.duo{display:block}.duo figure+figure{margin-top:28px}}
 
 /* 자주 묻는 것 */
-.fq h3{font-size:inherit;font-weight:600;border-top:1px solid var(--l)}.fq{border-bottom:1px solid var(--l)}.fq button{display:flex;justify-content:space-between;align-items:center;gap:24px;width:100%;min-height:72px;padding:14px 0;font-size:var(--t1);line-height:1.42;letter-spacing:-.028em;font-weight:600}
+.fq h3{font-size:inherit;font-weight:600;border-top:1px solid var(--l)}.fq{border-bottom:1px solid var(--l)}.fq button{display:flex;justify-content:space-between;align-items:center;gap:24px;width:100%;min-height:72px;padding:14px 0;font-size:var(--t1);line-height:1.42;letter-spacing:-.016em;font-weight:600}
 .fq button::after{content:"";flex:none;width:18px;height:15.6px;background:var(--k);clip-path:var(--dot);transition:transform .24s var(--out),background-color var(--press)}.fq button[aria-expanded=true]::after{transform:rotate(180deg)}.fq button:active::after{background:var(--g)}
 @media(hover:hover){.fq button:hover::after{transform:translateY(3px)}.fq button[aria-expanded=true]:hover::after{transform:rotate(180deg) translateY(3px)}}.fq button:focus-visible{outline-offset:-3px}
 .fq div p{max-width:44em;padding:0 24px 28px 0;line-height:1.75}.fq div p+p{margin-top:-14px}
@@ -60,7 +60,7 @@
 @media(hover:hover){.ub:hover{text-decoration-thickness:3px}}.ub:active{color:var(--g);transition-duration:var(--press)}.ub:focus-visible{outline:3px solid var(--k);outline-offset:4px}
 .ag{padding-bottom:18px}.fd .ck{margin-bottom:0}.ag .sm{padding-left:40px}.ag .er{padding-left:40px}
 .sd2 dl div+div{margin-top:28px}.sd2 dt{font-weight:600;margin-bottom:4px}.sd2 .sm{margin-top:4px}
-.doc{max-width:800px}.doc h2{font-size:var(--t1);font-weight:600;line-height:1.46;letter-spacing:-.028em;margin:56px 0 12px}.doc h2:first-child{margin-top:0}.doc p,.doc li{line-height:1.8}.doc p+p{margin-top:1em}
+.doc{max-width:800px}.doc h2{font-size:var(--t1);font-weight:600;line-height:1.46;letter-spacing:-.016em;margin:56px 0 12px}.doc h2:first-child{margin-top:0}.doc p,.doc li{line-height:1.8}.doc p+p{margin-top:1em}
 .gd{margin-top:20px;border-top:1px solid var(--l)}.gd div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:0 24px;padding:14px 0;border-bottom:1px solid var(--l)}.gd dt{font-weight:600}.gd dd{margin:0;line-height:1.7;overflow-wrap:anywhere}@media(max-width:767px){.gd div{grid-template-columns:1fr}}
 
 /* 안내: 문의 접수 · 없는 페이지 */

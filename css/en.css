@@ -1,6 +1,6 @@
 /* English pages: wider words need slightly looser tracking, and the longest titles are set a step smaller where needed */
-html[lang="en"] body{word-break:normal;overflow-wrap:anywhere;letter-spacing:-.004em}
-html[lang="en"] .Q{letter-spacing:-.026em}
+html[lang="en"] body{word-break:normal;overflow-wrap:anywhere;letter-spacing:0}
+html[lang="en"] .Q{letter-spacing:-.014em}
 html[lang="en"] .hd nav{gap:28px}
 html[lang="en"] .hd nav a{white-space:nowrap}
 @media(max-width:1100px){html[lang="en"] .hd nav{gap:20px}}
@@ -20,8 +20,6 @@ html[lang="en"].world .hero .lo{max-width:50vw}
 /* 낮은 전화 화면: 함께한 곳 이름이 길어서 글과 줄 사이를 줄인다 */
 @media(max-width:767px) and (max-height:720px){html[lang="en"].world .who .Q{font-size:min(6.6vw,34px)}html[lang="en"].world .who>p{top:calc(var(--hd) + 2svh + 7vw*2.32 + 6px);font-size:var(--t3);line-height:1.4}html[lang="en"].world .who dl{bottom:58px}html[lang="en"].world .who dl div{padding:6px 0}html[lang="en"].world .who dd ul{font-size:var(--t3);line-height:1.5;gap:0 .7em}html[lang="en"].world .who>.ln{bottom:10px}}
 /* 좁은 전화 화면: 머리글의 문의와 메뉴가 화면 안에 들도록 사이를 좁히고 */
-@media(max-width:480px){html[lang="en"] .hd nav{gap:12px}html[lang="en"] .hd .q2{padding:0 14px}}
-@media(max-width:374px){html[lang="en"] .hd nav{gap:9px}html[lang="en"] .hd .q2{padding:0 11px}}
 /* 홈이 아닌 쪽의 큰 제목은 줄 길이를 고르게 나눈다 */
 html[lang="en"]:not(.world) .Q{text-wrap:balance}
 

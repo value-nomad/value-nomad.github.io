@@ -7,7 +7,7 @@
 .toc a::after{content:"";display:inline-block;width:9px;height:7.8px;margin-left:8px;vertical-align:.08em;background:var(--k);clip-path:var(--dot);transform:scale(0);transform-origin:50% 0;transition:transform .22s var(--out)}
 .toc a.now{color:var(--k)}.toc a.now::after{transform:none}@media(hover:hover){.toc a:hover{color:var(--k)}}.toc a:active{color:var(--g)}
 .tx2{max-width:var(--read);--read:840px}
-.tx2 h2{font-size:var(--t1);line-height:1.4;letter-spacing:-.032em;font-weight:600;margin:72px 0 16px;scroll-margin-top:0}.tx2 h2:first-child{margin-top:0}
+.tx2 h2{font-size:var(--t1);line-height:1.4;letter-spacing:-.02em;font-weight:600;margin:72px 0 16px;scroll-margin-top:0}.tx2 h2:first-child{margin-top:0}
 .tx2 p{line-height:1.8;text-wrap:wrap}.tx2 p+p{margin-top:1.1em}
 .tx2 figure{margin:48px 0}.tx2 figure+h2{margin-top:72px}.tx2 .wide{margin-right:calc((100vw - var(--m)*2 - 24px)*-.75 + var(--read) - var(--m))}
 .two{display:flex;gap:24px;margin:48px 0}.two figure{flex:var(--ar,1) 1 0;min-width:0;margin:0}

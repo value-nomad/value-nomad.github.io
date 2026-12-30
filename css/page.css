@@ -2,7 +2,7 @@
 .pt{padding:48px var(--m) 96px}.pt h1{margin-bottom:24px}.pt .t1+.t1{margin-top:12px}
 .jump{display:flex;flex-wrap:wrap;gap:0 34px;margin-top:24px}.jump .ln{font-weight:600}
 .s{display:grid;grid-template-columns:3fr 9fr;gap:0 24px;padding:96px var(--m) 0}
-.s>h2{font-size:var(--t1);line-height:1.46;letter-spacing:-.028em;font-weight:600}
+.s>h2{font-size:var(--t1);line-height:1.46;letter-spacing:-.016em;font-weight:600}
 .s .Q+.t1,.s .t1+.t1,.s .t1+.ln{margin-top:24px}
 .end{padding-bottom:96px}
 .bc{display:flex;gap:10px;align-items:center;color:var(--g);min-height:44px}.bc a{display:flex;flex:none;align-items:center;min-height:44px;color:var(--k);font-weight:600;white-space:nowrap}
