@@ -8,7 +8,7 @@
 .lt .p{stroke:var(--k);stroke-dasharray:3 3;stroke-dashoffset:3}.lt i{position:absolute;left:10%;top:11.6%;width:80%;aspect-ratio:1/.866;background:var(--k);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:50% 38%;transition:transform .48s var(--out)}
 .lt span{position:absolute;font-family:Mont,Montserrat,sans-serif;font-weight:400;font-size:var(--t1);color:var(--g);transition:color .24s}.lt .now{color:var(--k)}.lt .a{left:0;bottom:calc(100% + 12px)}.lt .b{right:0;bottom:calc(100% + 12px)}.lt .c{left:calc(50% + 28px);bottom:-2%}
 .st{padding:14svh 0 18svh}.st+.st{border-top:1px solid var(--l)}.st:first-child{padding-top:10svh}
-.st h2 span{display:block;font-family:Mont,Montserrat,sans-serif;font-weight:400;letter-spacing:-.012em}.st>.t1{margin-top:20px}.st .dl{margin-top:48px}.st .dl>div{grid-template-columns:1fr;gap:4px}.st .dl dt{font-size:var(--t1);line-height:1.42;letter-spacing:-.016em}.st .dl dd{color:var(--g)}.st .dl b{font-family:Mont,Montserrat,sans-serif;font-weight:400;margin-left:10px;letter-spacing:0}
+.st h2 span{display:block;font-family:Mont,Montserrat,sans-serif;font-weight:400;letter-spacing:-.012em}.st>.t1{margin-top:20px}.st .dl{margin-top:48px}.st .dl>div{grid-template-columns:1fr;gap:4px}.st .dl dt{font-size:var(--t1);line-height:1.42;letter-spacing:-.016em}.st .dl dd{color:var(--g)}.st .dl dd{display:flex;flex-wrap:wrap;column-gap:14px}.st .dl b{font-family:Mont,Montserrat,sans-serif;font-weight:400;letter-spacing:0}
 .gv{margin-top:36px}.gv div{display:grid;grid-template-columns:7.4em minmax(0,1fr);gap:0 20px;border-top:1px solid var(--l);padding:13px 0 15px}.gv dt{font-weight:600}
 
 /* 도식: 브랜드 가이드의 그리는 법. 선 2px, 기울기 60°, 곡선 없음, 검은 면 하나가 볼 곳 */
